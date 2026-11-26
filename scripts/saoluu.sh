@@ -28,3 +28,4 @@ else
     echo "[$(date '+%Y-%m-%d %H:%M:%S')] | $BACKUP_FILE | THAT BAI" >> "$LOG_FILE"
     exit 1
 fi
+echo "Ket thuc tien trinh sao luu."
