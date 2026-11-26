@@ -1,0 +1,20 @@
+==========================================
+       THONG TIN KIEM TRA HE THONG        
+==========================================
+Nguoi dung hien tai : limft
+Ten may tinh        : DESKTOP-RSKQEDD
+Ngay gio hien tai   : 26/11/2026 05:28:04
+Phien ban Kernel    : 6.18.58.1-microsoft-standard-WSL2
+
+--- Dung luong RAM ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.6Gi       404Mi       3.2Gi       4.1Mi       135Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+--- Dung luong O dia ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.3G  955G   1% /
+
+--- Kiem tra ket noi mang ---
+Trang thai mang     : Co ket noi mang
+==========================================
